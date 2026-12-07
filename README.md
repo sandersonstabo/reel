@@ -1,20 +1,20 @@
 # Reel
 
-A very tiny and efficient game clipper for Windows, that automatically detects the game you're playing as well.
+A very tiny and efficient game clipper for Windows, that automatically detects when you're playing a game.
 
 **Features**
 
-* Full definition video quality
-* Tiny tray app (0.1mb ram usage when idle)
-* Fully anti-cheat compliant (Reel captures your video buffer for your monitor and does not hook into any game)
-* Fully customizable
-* Captures only game audio
+- Full quality video, no watermarks or limits
+- Tiny tray app (0.1MB ram usage when idle)
+- Safe with any anti-cheat (Reel captures your video buffer for your monitor and does not hook into any game)
+- Records only game audio (no Discord, Spotify, or notifications)
+- Easy to customize (clip length, quality, hotkey, and file size for Discord)
 
 # Setup
 
-* Make sure you are on the latest Windows 11 edition
-* Download the installer from Releases
-* Press F9 to clip any game, or customize your Reel configuration from your tray
+1. Make sure you are on the latest Windows 11 build
+2. Download and run the installer from [Releases](https://github.com/sandersonstabo/reel/releases/latest) *(if Windows pops up a warning, click **More info → Run anyway**)*.
+3. Press **F9** while playing to save a clip to `Videos\Reel\<Game>\`, or right-click the tray icon to change settings.
 
 ## License
 
